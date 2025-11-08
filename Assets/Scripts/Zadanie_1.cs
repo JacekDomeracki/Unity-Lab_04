@@ -14,7 +14,7 @@ public class Zadanie_1 : MonoBehaviour
     public GameObject block;            // prefabrykat kostki
     public int blockLimit = 10;         // liczba kostek do wygenerowania - ustawienie w Inspektorze
     int blockLimitClamp;            // ograniczenie liczby kostek do obszaru płaszczyzny
-    Renderer planeRenderer;         // renderer płaszczyzny - dane bounds
+    Renderer planeRenderer;         // renderer płaszczyzny
     public List<Material> objectMaterials = new List<Material>();       // lista materiałów - podłączenie 5 różnych w Inspektorze
     System.Random random = new System.Random();         // systemowy generator liczb losowych
     GameObject blockInstant;        // instancja bieżącej kostki uzyskanej z prefabrykatu

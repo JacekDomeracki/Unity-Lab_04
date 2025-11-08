@@ -11,7 +11,7 @@ public class Zadanie_4 : MonoBehaviour
     public Transform player;
 
     public float sensitivity = 200f;
-    float xRotation = 0f;       // aktualna rotacja wokół osi X kamery
+    float xRotation = 0f;       // aktualna rotacja wokół osi x kamery
 
     void Start()
     {
